@@ -1,0 +1,225 @@
+{
+ "status": {
+  "Usable": 1324,
+  "No text": 665,
+  "Duplicate": 7,
+  "Stub or test (<30 words)": 4
+ },
+ "keywords": [
+  [
+   "astrological predictions",
+   81
+  ],
+  [
+   "horoscope today",
+   67
+  ],
+  [
+   "zodiac signs",
+   66
+  ],
+  [
+   "crime news",
+   40
+  ],
+  [
+   "horoscope readings",
+   38
+  ],
+  [
+   "daily horoscope",
+   34
+  ],
+  [
+   "ahmedabad",
+   32
+  ],
+  [
+   "mumbai news",
+   31
+  ],
+  [
+   "mumbai",
+   30
+  ],
+  [
+   "hyderabad",
+   30
+  ],
+  [
+   "pune news",
+   30
+  ],
+  [
+   "chennai news",
+   29
+  ],
+  [
+   "pune",
+   28
+  ],
+  [
+   "kolkata news",
+   28
+  ],
+  [
+   "delhi news",
+   27
+  ],
+  [
+   "hyderabad news",
+   27
+  ],
+  [
+   "delhi",
+   25
+  ],
+  [
+   "bjp",
+   24
+  ],
+  [
+   "viral news",
+   24
+  ],
+  [
+   "bengaluru",
+   24
+  ]
+ ],
+ "unique_keywords": 5294,
+ "entities": [
+  [
+   "India",
+   "GPE",
+   273
+  ],
+  [
+   "Delhi",
+   "GPE",
+   167
+  ],
+  [
+   "Mumbai",
+   "GPE",
+   125
+  ],
+  [
+   "PTI",
+   "ORG",
+   75
+  ],
+  [
+   "Bengaluru",
+   "GPE",
+   65
+  ],
+  [
+   "US",
+   "GPE",
+   64
+  ],
+  [
+   "Times of India",
+   "ORG",
+   63
+  ],
+  [
+   "BJP",
+   "ORG",
+   62
+  ],
+  [
+   "Hyderabad",
+   "GPE",
+   60
+  ],
+  [
+   "Narendra Modi",
+   "PERSON",
+   58
+  ],
+  [
+   "Gujarat",
+   "GPE",
+   53
+  ],
+  [
+   "Kolkata",
+   "GPE",
+   46
+  ],
+  [
+   "Karnataka",
+   "GPE",
+   41
+  ],
+  [
+   "Instagram",
+   "ORG",
+   41
+  ],
+  [
+   "Lok Sabha",
+   "ORG",
+   40
+  ],
+  [
+   "Uttar Pradesh",
+   "GPE",
+   38
+  ],
+  [
+   "Ahmedabad",
+   "GPE",
+   37
+  ],
+  [
+   "Chennai",
+   "GPE",
+   35
+  ],
+  [
+   "Congress",
+   "ORG",
+   34
+  ],
+  [
+   "IPC",
+   "ORG",
+   31
+  ]
+ ],
+ "topics": {
+  "0": "minister, government, bjp, delhi, state, party, congress, hindi, modi, chief",
+  "1": "road, police, traffic, airport, pune, vehicles, hyderabad, incident, mumbai, pm",
+  "2": "happy, lord, love, life, ganesha, ganesh, world, chaturthi, wishing, filled",
+  "3": "india, company, world, global, growth, market, indian, gandhi, brand, space",
+  "4": "ai, chennai, beach, local, data, tambaram, body, skills, weight, help",
+  "5": "rs, metro, crore, ipo, project, cent, tax, price, income, chennai",
+  "6": "water, blast, temple, cafe, bengaluru, city, rameshwaram, karnataka, march, ram",
+  "7": "police, woman, old, accused, case, video, incident, family, man, hospital",
+  "8": "step, app, bank, paytm, online, google, security, users, payments, card",
+  "9": "work, life, horoscope, health, mother, love, good, today, week, lucky"
+ },
+ "clusters": {
+  "0": "ai, security, google, app, data, users, online, whatsapp, skills, free",
+  "1": "police, incident, accused, woman, blast, hospital, old, case, man, cafe",
+  "2": "horoscope, work, health, love, zodiac, week, lucky, life, good, positive",
+  "3": "metro, road, traffic, airport, chennai, pune, project, railway, water, ahmedabad",
+  "4": "rs, paytm, company, bank, india, ipo, cent, market, rbi, crore",
+  "5": "happy, lord, love, festival, mother, shiva, holi, mahashivratri, temple, ganesh",
+  "6": "bjp, minister, congress, party, delhi, modi, sabha, elections, candidates, state",
+  "7": "ambani, wedding, radhika, film, merchant, anant, trailer, pre, movie, jamnagar"
+ },
+ "findings": [
+  "2,000 rows scraped; 1,324 usable after removing 665 with no text, 4 stubs and 7 duplicates.",
+  "120 bylines; TN City Desk is the most prolific (207 articles, 16%).",
+  "Median article length is 335 words (mean 384).",
+  "Most common keywords: astrological predictions (81), horoscope today (67), zodiac signs (66).",
+  "Sentiment: 62% positive, 13% neutral, 25% negative. It reflects word tone, not editorial stance.",
+  "Most-mentioned entities: India, Delhi, Mumbai, PTI, Bengaluru.",
+  "KeyBERT exact match with human keywords is 6.9% (72.8% share at least a word).",
+  "Summaries, ROUGE-1: TextRank 0.32 vs first-two-sentences baseline 0.40."
+ ]
+}
